@@ -1,5 +1,12 @@
 # 发条小镇 · 模型公开下载
 
+## 小镇38栋非功能建筑（补充发布）
+
+[38栋建筑公开下载 v0.3.1-buildings38](https://github.com/Tino466/clockwork-town-models/releases/tag/v0.3.1-buildings38) · [逐栋中文说明](BUILDINGS_38_GUIDE.md) · [文件对照清单](BUILDINGS_38_FILES.csv)
+
+商业10栋、住宅12栋、工坊仓储8栋、山地建筑8栋。采用后来的闭门入口修正版v3，含38个GLB、38个Blender源工程和190张实际模型图；不是可进入室内的功能建筑。每栋名称、用途、尺寸、母体族和所在ZIP均已列明。
+
+
 [公开Release下载页](https://github.com/Tino466/clockwork-town-models/releases/tag/v0.3.0-environment)
 
 ## 每个模型是什么
